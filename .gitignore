@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+mlruns/
+mlflow.db
+.ipynb_checkpoints/
+*.joblib
+.DS_Store
+.env
